@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 66f2451a45d1b5342ae76ba1f49212a8, type: 3}
   m_Name: Enemy1
   m_EditorClassIdentifier: Assembly-CSharp::EnemySO
-  enemyPrefab: {fileID: 0}
-  strength: 0
-  hitpoints: 0
-  speed: 0
+  enemyPrefab: {fileID: 4267561618410900130, guid: e2f055e475ddbe943af4b1179c0b06aa, type: 3}
+  strength: 1
+  hitpoints: 1
+  speed: 0.8
