@@ -15,4 +15,4 @@ MonoBehaviour:
   enemyPrefab: {fileID: 8102185074921687388, guid: c4ef15526e2711a4386b557d46fc3f44, type: 3}
   strength: 3
   hitpoints: 3
-  speed: 0.5
+  speed: 0.3

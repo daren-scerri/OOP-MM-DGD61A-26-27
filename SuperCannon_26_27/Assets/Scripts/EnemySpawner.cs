@@ -23,6 +23,9 @@ public class EnemySpawner : MonoBehaviour
 
             Vector3 enemySpawnPos = new Vector3(spawnPosX, GameData.YMax, 0);
             GameObject enemyInstance = Instantiate(enemyTypeList[enemyChoice].enemyPrefab, enemySpawnPos, Quaternion.identity);
+            enemyInstance.GetComponent<Enemy>().speed = enemyTypeList[enemyChoice].speed;
+            enemyInstance.GetComponent<Enemy>().strength = enemyTypeList[enemyChoice].strength;
+            enemyInstance.GetComponent<Enemy>().hitpoints = enemyTypeList[enemyChoice].hitpoints;
 
             yield return new WaitForSeconds(enemySpawnInterval);
         }
