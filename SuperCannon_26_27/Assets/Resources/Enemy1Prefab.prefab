@@ -10,7 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 3385933735779046781}
   - component: {fileID: -7406848627069264329}
-  - component: {fileID: 4724632020564842357}
+  - component: {fileID: 794285309105616355}
   - component: {fileID: 7076095701970939250}
   - component: {fileID: 2061124388237139878}
   - component: {fileID: 1059324228631677852}
@@ -51,7 +51,7 @@ MonoBehaviour:
   strength: 0
   hitpoints: 0
   speed: 0
---- !u!114 &4724632020564842357
+--- !u!114 &794285309105616355
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -60,9 +60,9 @@ MonoBehaviour:
   m_GameObject: {fileID: 4267561618410900130}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3294849f1f8e3b24582ac5a2c0024ae4, type: 3}
+  m_Script: {fileID: 11500000, guid: 16788ce0814c3b64fa26dcb334397b7f, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::DamageBehaviour
+  m_EditorClassIdentifier: '::'
 --- !u!212 &7076095701970939250
 SpriteRenderer:
   serializedVersion: 2

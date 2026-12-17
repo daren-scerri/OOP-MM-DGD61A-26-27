@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 1693767647989089909}
   - component: {fileID: 2539004830443271639}
   m_Layer: 0
-  m_Name: Cannonball
+  m_Name: CannonBall_Bullet
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

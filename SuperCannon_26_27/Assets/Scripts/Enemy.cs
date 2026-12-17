@@ -3,6 +3,11 @@ using UnityEngine;
 using System.Collections;
 using System.Collections.Generic;
 
+public interface ITakeDamage
+{
+    public void ApplyDamage(int hitpoints);
+}
+
 
 public class Enemy : MonoBehaviour
 {
@@ -26,7 +31,7 @@ public class Enemy : MonoBehaviour
 
         if (other.gameObject.name.Contains("Bullet"))
         {
-            GetComponent<DamageBehaviour>().ApplyDamage();
+            GetComponent<ITakeDamage>().ApplyDamage(hitpoints);
         }
     }
 

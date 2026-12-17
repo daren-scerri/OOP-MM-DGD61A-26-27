@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 5118691017807773538}
   - component: {fileID: 5553739969060594401}
   m_Layer: 0
-  m_Name: Missile
+  m_Name: Missile_Bullet
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0

@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 4617918507242051764}
   - component: {fileID: -8632024332561925638}
+  - component: {fileID: 6075647733365536508}
   - component: {fileID: 1489356102697819548}
   - component: {fileID: 8401847913131188982}
   - component: {fileID: 3559159590660142727}
@@ -50,6 +51,18 @@ MonoBehaviour:
   strength: 0
   hitpoints: 0
   speed: 0
+--- !u!114 &6075647733365536508
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8102185074921687388}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3294849f1f8e3b24582ac5a2c0024ae4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DamageBehaviour
 --- !u!212 &1489356102697819548
 SpriteRenderer:
   serializedVersion: 2
