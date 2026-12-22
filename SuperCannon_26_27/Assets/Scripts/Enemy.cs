@@ -31,6 +31,7 @@ public class Enemy : MonoBehaviour
 
         if (other.gameObject.name.Contains("Bullet"))
         {
+            GameManager.Instance.DisplayScore();
             GetComponent<ITakeDamage>().ApplyDamage(hitpoints);
         }
     }
